@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">  
+
+
+	<title>java operator</title>
+     
+     <script>
+     	let name = "shubham";
+        document.write(name);
+
+        console.log (typeof(name));
+        document.write("<br>");
+
+
+        let a = 20
+        let b = 30
+
+        document.write(a+=b);
+        document.write("<br>");
+
+        let c = 15
+        let d = 25
+
+        document.write(!(c>=d));
+        document.write("<br>");
+
+
+        let e = 10
+        let f = 20
+        document.write( e<f || e==f)
+         document.write("<br>");
+
+
+        let age = 15
+        if(age>18 && age<60){
+
+        document.write("you are eligible for vote");
+        }else{
+        	document.write("you are not eligible for vote")
+         document.write("<br>")
+        }
+
+        let g = 19
+        if(g/2==0){
+         document.write("no. is even")
+        }else{
+          document.write("no. is odd")
+          document.write("<br>") 
+        }
+        //how to find highest value
+        //given 30 20 25
+        
+
+        let h = 30
+        let i = 20
+        let j = 25
+
+
+        /*let h = Number(prompt("Enter First Number :"));
+        let i = Number(prompt("Enter Second Number  :"));
+        let j = Number(prompt("Enter Third Number :"));*/
+
+        if(h>i && h>j){
+          document.write("h");
+          document.write("<br>")
+
+        }else if(i>h && i>j){
+          document.write("i");
+        }else{
+          document.write("j");
+        } 
+
+        /*let k = confirm("monday");
+        {
+         document.write("true")
+         document.write("<br>")
+        }*/
+
+        let l = 6;
+        switch(l)
+        {
+         case 1:
+            document.write("monday");
+            break;
+         case 2:  
+             document.write("tuesday");
+            break; 
+
+         case 3:  
+             document.write("wednesday");
+            break;    
+         case 4:  
+             document.write("thursday");
+            break; 
+         case 5:  
+             document.write("friday");
+            break; 
+         case 6:  
+             document.write("saturday");
+              document.write("<br>")
+            break; 
+         case 7:  
+             document.write("sunday");
+            break; 
+
+         default: document.write("number is incorrect please use between 1 to 7") 
+                 document.write("<br>")} 
+
+
+
+            let sum=0
+             for (l=0; l<=20; l++){sum+=l}
+                /*document.write(l)
+                document.write("<br>")*/
+             {
+                document.write(sum)
+                document.write("<br>")
+             }
+
+
+     </script>
+
+</head>
+<body>
+      <button onclick="alert('hi guys')">click me to say hiii </button><br><br>
+      <button onmouseover="confirm('am i right ?')">click here
+          
+      </button>
+
+
+      <p id="para"></p>
+
+      <script>
+          
+               let p = document.getElementById("para")
+               p.innerHTML = "<i>how are you guys<i>";
+
+      </script>
+
+     <p class="pari"><b><i> I am good<i><b> </p>
+
+     <script>
+
+        let p = document.getElementsByClass("pari")
+                document.write(p.innerHTML);
+
+
+     </script>
+
+     <script>
+
+        let s = document.createElement("div");
+        s.innerHTML = "<i>what are you doing<i>";
+        s.style.color = 'red';
+
+        document.body.appendChild(s);
+
+        /*let div = document.getElementById("div");
+        div.appendChild(s);*/
+
+
+
+     </script>
+
+     <script>
+
+        let div = document.getElementById("div");
+
+        for(i=0; i<3; i++){
+
+            let h = document.createElement("div");
+             h.innerHTML = "<i><b>nothing<i><b>";
+             h.style.color = 'green';
+
+              document.body.appendChild(h);
+;
+
+        }
+
+
+         
+
+
+
+
+
+     </script>
+
+       
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
